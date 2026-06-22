@@ -1,0 +1,522 @@
+/* ═══════════════════════════════════════════════
+   Solar ICT Hub Dashboard — matching the reference
+   Clean white corporate intranet design
+   ═══════════════════════════════════════════════ */
+
+$font:        'Segoe UI', system-ui, -apple-system, sans-serif;
+$text:        #323130;
+$sub:         #605e5c;
+$light:       #a19f9d;
+$border:      #edebe9;
+$bg:          #f3f2f1;
+$card:        #ffffff;
+$accent:      #0078d4;
+$radius:      4px;
+$radius-lg:   8px;
+
+.page {
+  font-family: $font;
+  color: $text;
+  background: $bg;
+  min-height: 100vh;
+  padding: 16px;
+  box-sizing: border-box;
+}
+
+/* ══ TWO-COLUMN LAYOUT ══════════════════════════ */
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 280px;
+  gap: 16px;
+  max-width: 1400px;
+  align-items: start;
+
+  @media (max-width: 900px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.mainCol { display: flex; flex-direction: column; gap: 14px; }
+.sideCol { display: flex; flex-direction: column; gap: 14px; }
+
+/* ══ SHARED CARD ════════════════════════════════ */
+.card {
+  background: $card;
+  border-radius: $radius-lg;
+  padding: 16px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+}
+
+.sideCard {
+  background: $card;
+  border-radius: $radius-lg;
+  padding: 14px 16px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+}
+
+/* ══ SECTION HEADER ════════════════════════════ */
+.sectionHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.sectionTitle {
+  font-size: 15px;
+  font-weight: 700;
+  color: $text;
+}
+
+.viewAll {
+  font-size: 12px;
+  color: $accent;
+  text-decoration: none;
+  font-weight: 500;
+
+  &:hover { text-decoration: underline; }
+}
+
+/* ══ HERO ═══════════════════════════════════════ */
+.hero {
+  background: $card;
+  border-radius: $radius-lg;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+  min-height: 200px;
+
+  @media (max-width: 600px) { grid-template-columns: 1fr; }
+}
+
+.heroContent {
+  padding: 32px 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 8px;
+}
+
+.heroEyebrow {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  color: $accent;
+}
+
+.heroTitle {
+  font-size: 26px;
+  font-weight: 800;
+  color: $text;
+  margin: 0;
+  line-height: 1.2;
+}
+
+.heroSub {
+  font-size: 14px;
+  color: $sub;
+  margin: 0;
+  line-height: 1.5;
+}
+
+.heroCta {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 8px;
+  padding: 9px 18px;
+  background: $accent;
+  color: #fff;
+  border-radius: $radius;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  width: fit-content;
+  transition: background 0.15s;
+
+  &:hover { background: #106ebe; text-decoration: none; color: #fff; }
+}
+
+.heroImg {
+  background: linear-gradient(135deg, #0f3460 0%, #16213e 50%, #0a3d62 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.heroImgPlaceholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.heroImgOverlay {
+  text-align: center;
+  color: rgba(255,255,255,0.85);
+}
+
+.heroImgIcon {
+  display: block;
+  font-size: 48px;
+  margin-bottom: 8px;
+  filter: drop-shadow(0 0 12px rgba(255,200,0,0.5));
+}
+
+.heroImgTeam {
+  font-size: 13px;
+  font-weight: 600;
+  color: rgba(255,255,255,0.7);
+}
+
+/* ══ DEPARTMENTS GRID ═══════════════════════════ */
+.deptGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+  gap: 12px;
+}
+
+.deptCard {
+  border-radius: $radius;
+  overflow: hidden;
+  border: 1px solid $border;
+  transition: box-shadow 0.15s, transform 0.15s;
+
+  &:hover {
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transform: translateY(-1px);
+  }
+}
+
+.deptCardHeader {
+  padding: 12px 14px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.deptCardIcon { font-size: 18px; }
+
+.deptCardName {
+  font-size: 13px;
+  font-weight: 700;
+  color: #fff;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.deptCardBody {
+  padding: 12px 14px;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.deptCardDesc {
+  font-size: 12px;
+  color: $sub;
+  line-height: 1.4;
+  margin: 0;
+}
+
+.deptCardLink {
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+
+  &:hover { text-decoration: underline; }
+}
+
+/* ══ WIDGETS ════════════════════════════════════ */
+.widgetRow {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+
+  @media (max-width: 800px) { grid-template-columns: 1fr; }
+}
+
+.widget {
+  background: $card;
+  border-radius: $radius-lg;
+  padding: 14px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+}
+
+.widgetWide {
+  grid-column: span 2;
+
+  @media (max-width: 800px) { grid-column: span 1; }
+}
+
+/* ─ Table ─ */
+.table { width: 100%; border-collapse: collapse; }
+
+.tableRow {
+  border-bottom: 1px solid $border;
+
+  &:last-child { border-bottom: none; }
+}
+
+.tdAvatar { width: 40px; padding: 8px 8px 8px 0; }
+
+.avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  font-weight: 700;
+  color: #fff;
+  flex-shrink: 0;
+}
+
+.empName { font-size: 13px; font-weight: 600; color: $text; padding: 8px 0 2px; }
+.empTitle { font-size: 11.5px; color: $sub; padding-bottom: 8px; }
+
+/* ─ Leave requests ─ */
+.leaveList { display: flex; flex-direction: column; gap: 10px; }
+
+.leaveItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid $border;
+
+  &:last-child { border-bottom: none; padding-bottom: 0; }
+}
+
+.leaveAvatar { flex-shrink: 0; }
+.leaveInfo { flex: 1; min-width: 0; }
+.leaveName  { font-size: 13px; font-weight: 600; color: $text; }
+.leaveType  { font-size: 12px; color: $sub; }
+.leaveDates { font-size: 11px; color: $light; margin-top: 2px; }
+
+/* ─ Helpdesk tickets ─ */
+.ticketList { display: flex; flex-direction: column; gap: 10px; }
+
+.ticketItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid $border;
+  flex-wrap: wrap;
+
+  &:last-child { border-bottom: none; padding-bottom: 0; }
+}
+
+.ticketId   { font-size: 12px; font-weight: 700; color: $accent; width: 72px; flex-shrink: 0; }
+.ticketDesc { font-size: 12.5px; color: $text; flex: 1; min-width: 0; }
+
+.statusBadge {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 12px;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+/* ─ IT Tickets donut chart ─ */
+.chartWrap {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.donut {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.donutHole {
+  position: absolute;
+  inset: 25%;
+  border-radius: 50%;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 0 1px $border;
+}
+
+.donutTotal { font-size: 18px; font-weight: 800; color: $text; line-height: 1; }
+.donutLabel { font-size: 9px; color: $light; margin-top: 2px; text-transform: uppercase; letter-spacing: 0.5px; }
+
+.chartLegend { display: flex; flex-direction: column; gap: 6px; }
+
+.legendItem { display: flex; align-items: center; gap: 7px; }
+.legendDot  { width: 10px; height: 10px; border-radius: 50%; flex-shrink: 0; }
+.legendText { font-size: 12px; color: $sub; }
+
+/* ─ Projects ─ */
+.projectList { display: flex; flex-direction: column; gap: 12px; }
+
+.projectItem { display: flex; align-items: center; gap: 10px; }
+
+.projectName {
+  font-size: 13px;
+  color: $text;
+  width: 180px;
+  flex-shrink: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.progressBar {
+  flex: 1;
+  height: 8px;
+  background: $border;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.progressFill {
+  height: 100%;
+  border-radius: 4px;
+  transition: width 0.6s ease;
+}
+
+.projectPct {
+  font-size: 12px;
+  font-weight: 700;
+  width: 34px;
+  text-align: right;
+  flex-shrink: 0;
+}
+
+/* ══ COMPANY NEWS ═══════════════════════════════ */
+.newsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 12px;
+}
+
+.newsCard {
+  border-radius: $radius;
+  overflow: hidden;
+  border: 1px solid $border;
+  text-decoration: none;
+  color: inherit;
+  display: flex;
+  flex-direction: column;
+  transition: box-shadow 0.15s, transform 0.15s;
+
+  &:hover {
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transform: translateY(-1px);
+    text-decoration: none;
+    color: inherit;
+  }
+}
+
+.newsImg {
+  height: 100px;
+  display: flex;
+  align-items: flex-end;
+  padding: 8px 10px;
+}
+
+.newsImgLogo { font-size: 11px; font-weight: 700; color: rgba(255,255,255,0.8); }
+
+.newsBody { padding: 10px 12px 14px; flex: 1; }
+
+.newsDate    { font-size: 11px; color: $light; margin-bottom: 4px; }
+.newsTitle   { font-size: 13px; font-weight: 700; color: $text; line-height: 1.3; margin-bottom: 6px; }
+.newsSummary { font-size: 12px; color: $sub; line-height: 1.4; }
+
+/* ══ SIDEBAR ════════════════════════════════════ */
+
+/* Announcements */
+.annoList { display: flex; flex-direction: column; gap: 10px; }
+
+.annoItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid $border;
+
+  &:last-child { border-bottom: none; padding-bottom: 0; }
+}
+
+.annoIcon  { font-size: 18px; flex-shrink: 0; }
+.annoTitle { font-size: 13px; font-weight: 500; color: $text; line-height: 1.3; }
+.annoDate  { font-size: 11px; color: $light; margin-top: 3px; }
+
+/* Quick Links */
+.quickList { display: flex; flex-direction: column; gap: 2px; }
+
+.quickItem {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 7px 6px;
+  font-size: 13px;
+  color: $text;
+  text-decoration: none;
+  border-radius: $radius;
+  transition: background 0.1s, color 0.1s;
+
+  &:hover {
+    background: #f3f2f1;
+    color: $accent;
+    text-decoration: none;
+  }
+}
+
+.quickIcon { font-size: 16px; width: 22px; text-align: center; flex-shrink: 0; }
+
+/* Birthdays */
+.bDayList { display: flex; flex-direction: column; gap: 10px; }
+
+.bDayItem {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.bDayAvatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 700;
+  color: #fff;
+  flex-shrink: 0;
+}
+
+.bDayName  { font-size: 13px; font-weight: 600; color: $text; }
+.bDayRole  { font-size: 11.5px; color: $sub; }
+.bDayEmoji { margin-left: auto; font-size: 20px; }
+
+/* Greeting card */
+.greetCard {
+  background: linear-gradient(135deg, #0f3460 0%, #0a3d62 100%);
+  border-radius: $radius-lg;
+  padding: 20px;
+  text-align: center;
+  color: #fff;
+}
+
+.greetIcon { font-size: 32px; margin-bottom: 8px; }
+.greetText { font-size: 14px; font-weight: 700; margin-bottom: 4px; }
+.greetSub  { font-size: 12px; color: rgba(255,255,255,0.65); }

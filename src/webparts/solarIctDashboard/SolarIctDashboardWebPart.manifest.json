@@ -1,0 +1,26 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx/client-side-web-part-manifest.schema.json",
+  "id": "a9b8c7d6-e5f4-3a2b-1c0d-9e8f7a6b5c4d",
+  "alias": "SolarIctDashboardWebPart",
+  "componentType": "WebPart",
+  "version": "*",
+  "manifestVersion": 2,
+  "requiresCustomScript": false,
+  "supportedHosts": ["SharePointWebPart", "TeamsPersonalApp", "TeamsTab"],
+  "supportsThemeVariants": true,
+  "preconfiguredEntries": [
+    {
+      "groupId": "5c03119e-3074-46fd-976b-c60198311f70",
+      "group": { "default": "Other" },
+      "title": { "default": "Solar ICT Hub Dashboard" },
+      "description": { "default": "Hub Site dashboard for Solar ICT with department overview, news, and quick links" },
+      "officeFabricIconFontName": "ViewDashboard",
+      "properties": {
+        "title": "Solar ICT Hub Dashboard",
+        "portalUrl": "",
+        "showWelcome": true,
+        "departments": "HR,IT,Finance,Commercial,Engineering & Ops,R&D"
+      }
+    }
+  ]
+}

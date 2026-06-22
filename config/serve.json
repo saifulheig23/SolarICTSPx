@@ -1,0 +1,19 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/core-build/serve.schema.json",
+  "port": 4321,
+  "https": true,
+  "serveConfigurations": {
+    "default": {
+      "pageUrl": "https://{tenant}.sharepoint.com/sites/{hub-site}",
+      "customActions": {
+        "f4a5b6c7-d8e9-0f1a-2b3c-4d5e6f7a8b9c": {
+          "location": "ClientSideExtension.ApplicationCustomizer",
+          "properties": {
+            "portalUrl": "",
+            "departments": "HR,IT,Finance,Commercial,Engineering & Ops,R&D"
+          }
+        }
+      }
+    }
+  }
+}

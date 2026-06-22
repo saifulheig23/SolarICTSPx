@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Elements xmlns="http://schemas.microsoft.com/sharepoint/">
+  <CustomAction
+    Title="SolarIctNavApplicationCustomizer"
+    Location="ClientSideExtension.ApplicationCustomizer"
+    ClientSideComponentId="f4a5b6c7-d8e9-0f1a-2b3c-4d5e6f7a8b9c"
+    ClientSideComponentProperties="{&quot;portalUrl&quot;:&quot;&quot;,&quot;departments&quot;:&quot;HR,IT,Finance,Commercial,Engineering &amp; Ops,R&amp;D&quot;}">
+  </CustomAction>
+</Elements>

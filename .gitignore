@@ -1,0 +1,9 @@
+node_modules
+.heft
+lib
+dist
+release
+sharepoint/solution
+temp
+*.log
+.DS_Store

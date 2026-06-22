@@ -1,0 +1,22 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/core-build/config/v1/config.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "solar-ict-nav-application-customizer": {
+      "components": [
+        {
+          "entrypoint": "./lib/extensions/solarIctNav/SolarIctNavApplicationCustomizer.js",
+          "manifest": "./src/extensions/solarIctNav/SolarIctNavApplicationCustomizer.manifest.json"
+        }
+      ]
+    },
+    "solar-ict-dashboard-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/solarIctDashboard/SolarIctDashboardWebPart.js",
+          "manifest": "./src/webparts/solarIctDashboard/SolarIctDashboardWebPart.manifest.json"
+        }
+      ]
+    }
+  }
+}

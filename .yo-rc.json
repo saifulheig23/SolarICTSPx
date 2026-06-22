@@ -1,0 +1,12 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "isCreatingSolution": true,
+    "environment": "spo",
+    "version": "1.18.2",
+    "libraryName": "solar-ict-hub-dashboard",
+    "libraryId": "c1d2e3f4-a5b6-7c8d-9e0f-1a2b3c4d5e6f",
+    "packageManager": "npm",
+    "isDomainIsolated": false,
+    "nodeVersion": "18.20.8"
+  }
+}
